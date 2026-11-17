@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1794331586 source:c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\image_io.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"image_io.h"
+	"stb_image.h"
+	"stb_image_write.h"
+
+1794331570 c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\image_io.h
+
+1794331418 c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1794331418 c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\stb_image_write.h
+	<stdlib.h>
+	<stdio.h>
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+	<assert.h>
+
+1794331418 source:c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\main.c
+	<stdio.h>
+	"image_io.h"
+
