@@ -9,15 +9,19 @@
 
 #include <stdio.h>
 #include "image_io.h"
+#include "image_processing.h"
 
 /* static: image arrays are too large for local (stack) variables */
 static unsigned char image[MAX_HEIGHT][MAX_WIDTH];
+static unsigned char out_image [MAX_HEIGHT][MAX_WIDTH];
 
 int main(void)
 {
     /* Declare */
     char filename[100];
     int width, height;
+    static unsigned char out_image [MAX_HEIGHT][MAX_WIDTH];
+
 
     /* Input: read the image file */
     printf("Image file (e.g. images/cat.jpg): ");
@@ -31,11 +35,17 @@ int main(void)
     printf("Top-left pixel:  %d\n", image[0][0]);
     printf("Center pixel:    %d\n", image[height / 2][width / 2]);
 
+    lowpass(image, out_image, height, width);
 
     /* Output: save the image (the extension picks the format) */
+
     if (!writeImage("output/result2.png", image, width, height)) {
         return 1;
     }
+    if (!writeImage("output/result_test_lowpass.png", out_image, width, height)) {
+        return 1;
+    }
+
     printf("Saved output/result2.png\n");
 
     return 0;
