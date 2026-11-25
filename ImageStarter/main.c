@@ -8,12 +8,17 @@
  */
 
 #include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 #include "image_io.h"
 #include "image_processing.h"
 
 /* static: image arrays are too large for local (stack) variables */
 static unsigned char image[MAX_HEIGHT][MAX_WIDTH];
 static unsigned char out_image [MAX_HEIGHT][MAX_WIDTH];
+
+void kmeans_segment(unsigned char image[MAX_HEIGHT][MAX_WIDTH], unsigned char out_image[MAX_HEIGHT][MAX_WIDTH],
+                    int height, int width, int k);
 
 int main(void)
 {
@@ -36,6 +41,7 @@ int main(void)
     printf("Center pixel:    %d\n", image[height / 2][width / 2]);
 
     lowpass(image, out_image, height, width);
+    kmeans_segment(image, out_image, height, width, 3);
 
     /* Output: save the image (the extension picks the format) */
 
@@ -43,6 +49,9 @@ int main(void)
         return 1;
     }
     if (!writeImage("output/result_test_lowpass.png", out_image, width, height)) {
+        return 1;
+    }
+    if (!writeImage("output/result_test_kmeans.png", out_image, width, height)) {
         return 1;
     }
 
