@@ -133,3 +133,12 @@
 1795576762 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.h
 	"image_io.h"
 
+1795576762 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.c
+	<stdio.h>
+	"image_processing.h"
+
+1795580517 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\kmeans.c
+	<stdlib.h>
+	<math.h>
+	"image_io.h"
+

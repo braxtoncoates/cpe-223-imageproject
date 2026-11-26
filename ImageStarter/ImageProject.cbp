@@ -41,6 +41,13 @@
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="image_io.h" />
+		<Unit filename="image_processing.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="image_processing.h" />
+		<Unit filename="kmeans.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
 		</Unit>

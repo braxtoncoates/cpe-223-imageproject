@@ -15,7 +15,8 @@
 
 /* static: image arrays are too large for local (stack) variables */
 static unsigned char image[MAX_HEIGHT][MAX_WIDTH];
-static unsigned char out_image [MAX_HEIGHT][MAX_WIDTH];
+static unsigned char lowpass_image [MAX_HEIGHT][MAX_WIDTH];
+static unsigned char kmeans_image [MAX_HEIGHT][MAX_WIDTH];
 
 void kmeans_segment(unsigned char image[MAX_HEIGHT][MAX_WIDTH], unsigned char out_image[MAX_HEIGHT][MAX_WIDTH],
                     int height, int width, int k);
@@ -25,8 +26,6 @@ int main(void)
     /* Declare */
     char filename[100];
     int width, height;
-    static unsigned char out_image [MAX_HEIGHT][MAX_WIDTH];
-
 
     /* Input: read the image file */
     printf("Image file (e.g. images/cat.jpg): ");
@@ -40,18 +39,19 @@ int main(void)
     printf("Top-left pixel:  %d\n", image[0][0]);
     printf("Center pixel:    %d\n", image[height / 2][width / 2]);
 
-    lowpass(image, out_image, height, width);
-    kmeans_segment(image, out_image, height, width, 3);
+    srand((unsigned)time(NULL));
+    lowpass(image, lowpass_image, height, width);
+    kmeans_segment(image, kmeans_image, height, width, 3);
 
     /* Output: save the image (the extension picks the format) */
 
     if (!writeImage("output/result2.png", image, width, height)) {
         return 1;
     }
-    if (!writeImage("output/result_test_lowpass.png", out_image, width, height)) {
+    if (!writeImage("output/result_test_lowpass.png", lowpass_image, width, height)) {
         return 1;
     }
-    if (!writeImage("output/result_test_kmeans.png", out_image, width, height)) {
+    if (!writeImage("output/result_test_kmeans.png", kmeans_image, width, height)) {
         return 1;
     }
 
