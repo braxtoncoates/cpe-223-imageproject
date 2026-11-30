@@ -17,9 +17,10 @@
 static unsigned char image[MAX_HEIGHT][MAX_WIDTH];
 static unsigned char lowpass_image [MAX_HEIGHT][MAX_WIDTH];
 static unsigned char kmeans_image [MAX_HEIGHT][MAX_WIDTH];
+static unsigned char histogram_image [MAX_HEIGHT][MAX_WIDTH];
 
-void kmeans_segment(unsigned char image[MAX_HEIGHT][MAX_WIDTH], unsigned char out_image[MAX_HEIGHT][MAX_WIDTH],
-                    int height, int width, int k);
+void kmeans_segment(unsigned char image[MAX_HEIGHT][MAX_WIDTH], unsigned char out_image[MAX_HEIGHT][MAX_WIDTH], int height, int width, int k);
+void histogram_equalize(unsigned char image[MAX_HEIGHT][MAX_WIDTH], unsigned char out_image[MAX_HEIGHT][MAX_WIDTH], int height, int width);
 
 int main(void)
 {
@@ -42,6 +43,7 @@ int main(void)
     srand((unsigned)time(NULL));
     lowpass(image, lowpass_image, height, width);
     kmeans_segment(image, kmeans_image, height, width, 3);
+    histogram_equalize(image, histogram_image, height, width);
 
     /* Output: save the image (the extension picks the format) */
 
@@ -52,6 +54,9 @@ int main(void)
         return 1;
     }
     if (!writeImage("output/result_test_kmeans.png", kmeans_image, width, height)) {
+        return 1;
+    }
+    if (!writeImage("output/result_test_histogram.png", histogram_image, width, height)) {
         return 1;
     }
 

@@ -125,8 +125,10 @@
 	<math.h>
 	<assert.h>
 
-1795576762 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\main.c
+1795724812 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\main.c
 	<stdio.h>
+	<stdlib.h>
+	<time.h>
 	"image_io.h"
 	"image_processing.h"
 
@@ -140,5 +142,8 @@
 1795580517 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\kmeans.c
 	<stdlib.h>
 	<math.h>
+	"image_io.h"
+
+1796070277 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\histogram.c
 	"image_io.h"
 
