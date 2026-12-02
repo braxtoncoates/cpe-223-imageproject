@@ -60,7 +60,7 @@ int main(void)
         return 1;
     }
 
-    printf("Saved output/result2.png\n");
+    printf("Saved each output in output folder.");
 
     return 0;
 }

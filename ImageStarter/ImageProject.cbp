@@ -37,6 +37,9 @@
 		<Linker>
 			<Add library="m" />
 		</Linker>
+		<Unit filename="histogram.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Unit filename="image_io.c">
 			<Option compilerVar="CC" />
 		</Unit>

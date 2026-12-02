@@ -8,8 +8,6 @@
 #define LEVELS 256
 
 /*
- * Equalize the histogram of image and store the result in out_image.
- * Steps:
  *   1. count pixels at each intensity
  *   2. probability = count / total pixels
  *   3. cumulative probability
