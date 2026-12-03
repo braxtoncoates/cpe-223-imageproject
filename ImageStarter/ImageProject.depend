@@ -125,26 +125,28 @@
 	<math.h>
 	<assert.h>
 
-1796089471 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\main.c
+1796328188 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\main.c
 	<stdio.h>
 	<stdlib.h>
 	<time.h>
 	"image_io.h"
-	"image_processing.h"
+	"lowpass_highpass.h"
 
-1795576762 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.h
+1796270222 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.h
 	"image_io.h"
 
-1795576762 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.c
+1796270222 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.c
 	<stdio.h>
 	"image_processing.h"
+	"image_io.h"
+	<stdlib.h>
 
-1796156105 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\kmeans.c
+1796327749 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\kmeans.c
 	<stdlib.h>
 	<math.h>
 	"image_io.h"
 
-1796088948 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\histogram.c
+1796328151 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\histogram.c
 	"image_io.h"
 
 1796197618 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\histogram.c
@@ -208,5 +210,8 @@
 	<stdlib.h>
 
 1796259420 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\lowpass_highpass.h
+	"image_io.h"
+
+1796270222 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\lowpass_highpass.h
 	"image_io.h"
 

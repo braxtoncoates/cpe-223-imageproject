@@ -91,7 +91,7 @@ int main(void)
     }
 
 
-    printf("Saved each output in output folder as:\noutput/result_test_lowpass.png\noutput/result_test_kmeans.png\noutput/result_test_highpass.png\noutput/result_test_histogram\n");
+    printf("Saved each output in output folder as:\noutput/result_test_lowpass.png\noutput/result_test_kmeans.png\noutput/result_test_highpass.png\noutput/result_test_histogram.png\n");
 
     return 0;
 }
