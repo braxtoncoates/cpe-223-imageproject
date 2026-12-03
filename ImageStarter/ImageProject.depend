@@ -191,19 +191,22 @@
 	<math.h>
 	"image_io.h"
 
-1796238629 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\main.c
+1796259971 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\main.c
 	<stdio.h>
 	<stdlib.h>
 	<time.h>
 	"image_io.h"
-	"image_processing.h"
+	"lowpass_highpass.h"
 
 1796237798 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\image_processing.h
 	"image_io.h"
 
-1796238985 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\image_processing.c
+1796258692 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\image_processing.c
 	<stdio.h>
 	"image_processing.h"
 	"image_io.h"
 	<stdlib.h>
+
+1796259420 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\lowpass_highpass.h
+	"image_io.h"
 

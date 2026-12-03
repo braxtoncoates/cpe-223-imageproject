@@ -1,3 +1,11 @@
+/*
+ * image_processing.c - Task #1.: Histogram equalization of grayscale images
+ * CPE 223 - Course Project
+ */
+
+
+
+
 #include <stdio.h>
 #include "image_processing.h"
 #include "image_io.h"
@@ -53,14 +61,18 @@ void highpass(unsigned char image[MAX_HEIGHT][MAX_WIDTH], unsigned char highpass
             //printf("next pixel!\n");  //confirming looping is correct
 
 //highpass image processing method of subtracting the lowpass filtered image from the regular image. essentially reversing the effects of lowpass.
-            highpass_image [i][j] = image[i][j] - lowpass_image[i][j];
+            int new_pixel = image[i][j] - lowpass_image[i][j];
+            new_pixel = new_pixel + 128;        // adding 128 to give middle ground in grayscale, gets rid of inverted image from the subtraction method
+
 //making sure that the pixels are within grayscale range, if not then assign it manually for min and max values.
-            if(highpass_image[i][j]>255){
-                highpass_image [i][j] = 255;
+            if(new_pixel>255){
+                new_pixel = 255;
             }
-            else if (highpass_image [i][j] < 0){
-                highpass_image [i][j] = 0;
+
+            else if (new_pixel < 0){
+                new_pixel = 0;
             }
+            highpass_image [i][j] = (unsigned char)new_pixel;
             //printf("%d ", highpass_image[i][j]);      //confirming that image comes out correctly mathematically
         }
     }
