@@ -1,0 +1,212 @@
+# depslib dependency file v1.0
+1794331586 source:c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\image_io.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"image_io.h"
+	"stb_image.h"
+	"stb_image_write.h"
+
+1794331570 c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\image_io.h
+
+1794331418 c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1794331418 c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\stb_image_write.h
+	<stdlib.h>
+	<stdio.h>
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+	<assert.h>
+
+1794331418 source:c:\users\ielgarhy\onedrive - western carolina university (wcu)\courses\2026-2027\cpe 223\week13\imagestarter_c\imagestarter\main.c
+	<stdio.h>
+	"image_io.h"
+
+1795572468 source:c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\main.c
+	<stdio.h>
+	"image_io.h"
+	"image_processing.h"
+
+1795571042 c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\image_io.h
+
+1795562752 source:c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\image_io.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"image_io.h"
+	"stb_image.h"
+	"stb_image_write.h"
+
+1795562631 c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1795562631 c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\stb_image_write.h
+	<stdlib.h>
+	<stdio.h>
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+	<assert.h>
+
+1795568824 source:c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\low_pass.c
+
+1795571866 c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\image_processing.h
+	"image_io.h"
+
+1795572651 source:c:\users\rive1234\documents\cpe-223-imageproject\imagestarter\image_processing.c
+	<stdio.h>
+	"image_processing.h"
+
+1795576762 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_io.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"image_io.h"
+	"stb_image.h"
+	"stb_image_write.h"
+
+1795576762 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_io.h
+
+1795576762 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1795576762 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\stb_image_write.h
+	<stdlib.h>
+	<stdio.h>
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+	<assert.h>
+
+1796089471 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"image_io.h"
+	"image_processing.h"
+
+1795576762 c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.h
+	"image_io.h"
+
+1795576762 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\image_processing.c
+	<stdio.h>
+	"image_processing.h"
+
+1796156105 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\kmeans.c
+	<stdlib.h>
+	<math.h>
+	"image_io.h"
+
+1796088948 source:c:\users\braxt\documents\cpe-223-imageproject\imagestarter\histogram.c
+	"image_io.h"
+
+1796197618 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\histogram.c
+	"image_io.h"
+
+1795821107 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\image_io.h
+
+1795821107 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\image_io.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"image_io.h"
+	"stb_image.h"
+	"stb_image_write.h"
+
+1795821107 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\stb_image.h
+	"stb_image.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<string.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<assert.h>
+	<stdint.h>
+	<emmintrin.h>
+	<intrin.h>
+	<arm_neon.h>
+
+1795821107 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\stb_image_write.h
+	<stdlib.h>
+	<stdio.h>
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+	<assert.h>
+
+1795821107 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\kmeans.c
+	<stdlib.h>
+	<math.h>
+	"image_io.h"
+
+1796259971 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"image_io.h"
+	"lowpass_highpass.h"
+
+1796237798 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\image_processing.h
+	"image_io.h"
+
+1796258692 source:c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\image_processing.c
+	<stdio.h>
+	"image_processing.h"
+	"image_io.h"
+	<stdlib.h>
+
+1796259420 c:\users\rive1234\documents\cpe_project\cpe-223-imageproject\imagestarter\lowpass_highpass.h
+	"image_io.h"
+
